@@ -21,6 +21,7 @@ Token cascade metrics, leaderboard rank, and MCP bridge — right in VS Code.
 - [Configuration](#configuration)
 - [Requirements](#requirements)
 - [Privacy](#privacy)
+- [Learn more](#learn-more)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -106,6 +107,13 @@ Optionally runs the SigRank MCP server inside VS Code so AI clients (Copilot, Cl
 ## Privacy
 
 Token counts only. Never your prompts. The extension reads local session logs and publishes signed token counts — four integers and a signature. No prompt content, no code, no transcripts. Run `SigRank: Dry Run` to inspect the exact payload before anything leaves your machine.
+
+## Learn more
+
+- [Methodology](https://signalaf.com/methodology) — how Υ Yield, Leverage, Velocity, SNR and 10xDEV are computed.
+- [The public board](https://signalaf.com/board/all) — the leaderboard shown in the Leaderboard view.
+- [SigRank vs ccusage](https://signalaf.com/vs/ccusage) — how the two tools differ.
+- [Compare operators](https://signalaf.com/compare) — compare two operators side by side.
 
 ## Contributing
 
